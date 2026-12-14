@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | KangaCafe</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Header and linked client logo -->
+    <header>
+      <a class="logo" href="index.html">
+        <img src="images/kanga-cafe-logo.webp" alt="KangaLife Café logo — KangaCafe home" width="90" height="90">
+        <span>KangaCafe</span>
+      </a>
+    </header>
+    <!-- Main navigation -->
+    <nav aria-label="Main navigation">
+      <ul>
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li>
+          <a href="menu.html">Menu</a>
+        </li>
+        <li>
+          <a href="about.html">About Us</a>
+        </li>
+        <li>
+          <a href="contact.html" class="active" aria-current="page">Contact</a>
+        </li>
+      </ul>
+    </nav>
+    <!-- Page content -->
+    <main id="main-content">
+      <section>
+        <h1>Contact KangaCafe</h1>
+        <p>Address: 123 High Street, Bendigo VIC 3550</p>
+        <p>Phone: (03) 5432 1234</p>
+        <p>Email: hello@kangacafe.com.au</p>
+        <h2>Our staff</h2>
+        <ul>
+          <li><span class="staff-name">Sofia Nguyen</span> – Café Manager</li>
+          <li><span class="staff-name">Jake Wilson</span> – Head Barista</li>
+          <li><span class="staff-name">Mia Patel</span> – Kitchen Supervisor</li>
+        </ul>
+        <h2>Send a message</h2>
+        <p id="form-note">This is a demonstration form. It does not send or store your message.</p>
+        <!-- No field names or delivery endpoint: typed values are not sent. -->
+        <form action="contact.html#form-note" method="get" aria-describedby="form-note">
+          <label for="visitor-name">Name</label>
+          <input id="visitor-name" type="text" autocomplete="name" required>
+          <label for="visitor-email">Email</label>
+          <input id="visitor-email" type="email" autocomplete="email" required>
+          <label for="visitor-message">Message</label>
+          <textarea id="visitor-message" rows="6" required></textarea>
+          <button type="submit">Submit demonstration</button>
+        </form>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 KangaCafe</p>
+    </footer>
+  </body>
+</html>
